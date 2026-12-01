@@ -1,0 +1,10 @@
+{
+  "appId": "pl.dachowski.przeglad",
+  "appName": "Przegląd",
+  "webDir": "www",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SystemBars": { "style": "LIGHT" }
+  }
+}

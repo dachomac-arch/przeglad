@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f4a5c">
+<title>Przegląd</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="i-shelf" viewBox="0 0 24 24"><path d="M4 20V5M8.5 20V5M13 20l3-15 4 .8-3 15z"/><path d="M2 20h20"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M4 19c3 0 6-2 6-7V5H4v7h3.5c0 3-1.5 4.5-3.5 4.5zM14 19c3 0 6-2 6-7V5h-6v7h3.5c0 3-1.5 4.5-3.5 4.5z"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-more" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M3 7V4h3M21 7V4h-3M3 17v3h3M21 17v3h-3M7 8v8M10 8v8M13.5 8v8M17 8v8"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+  <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2 3h3l2.6 12.4a2 2 0 0 0 2 1.6h8.6a2 2 0 0 0 2-1.5L22 7H6"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4 3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4zM9 4v13.5M15 6.5V20"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></symbol>
+  <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 17v5"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></symbol>
+  <symbol id="i-speaker" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></symbol>
+  <symbol id="i-mute" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.3-9.3M16 7l3 3M18 5l2 2"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M18 10h-1.3A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></symbol>
+  <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+  <symbol id="i-sail" viewBox="0 0 24 24"><path d="M12 2v15M12 3 5 15h7M13 6l6 9h-6"/><path d="M3 19c3 2 15 2 18 0"/></symbol>
+  <symbol id="i-sort" viewBox="0 0 24 24"><path d="M3 6h13M3 12h9M3 18h5M17 10v10M14 17l3 3 3-3"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0V11h4"/><path d="M10 6h8M10 10h8M10 14h8M10 18h4"/></symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-2.6-6.4M21 3v6h-6"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13a3 3 0 0 1 6 0v4"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ </defs>
+</svg>
+<div id="app">
+
+<!-- ===== Dziś ===== -->
+<section class="view on" id="v-today">
+ <header class="masthead">
+  <div class="mh-txt">
+   <div class="kicker" id="today-date"></div>
+   <h1 data-t="appName">Przegląd</h1>
+   <div class="mh-sub" id="status"></div>
+  </div>
+  <button class="round" id="refresh" aria-label="refresh"><svg><use href="#i-refresh"/></svg></button>
+ </header>
+ <div id="digest"></div>
+</section>
+
+<!-- ===== Wszystko ===== -->
+<section class="view" id="v-all">
+ <header class="bar"><h2 data-t="tabAll">Wszystko</h2><span class="count" id="allCount"></span></header>
+ <div class="search"><svg><use href="#i-search"/></svg><input id="q" type="search" data-p="searchPh" placeholder="Szukaj"></div>
+ <div class="chips" id="chips"></div>
+ <div id="allList" class="list"></div>
+</section>
+
+<!-- ===== Zapisane ===== -->
+<section class="view" id="v-saved">
+ <header class="bar"><h2 data-t="tabSaved">Zapisane</h2></header>
+ <div id="savedList" class="list"></div>
+</section>
+
+<!-- ===== Herold ===== -->
+<section class="view" id="v-ask">
+ <header class="bar"><i class="av big"></i><div><h2>Herold</h2><div class="sub" data-t="heroldSub"></div></div>
+  <button class="round sm" id="spk" aria-label="voice"></button></header>
+ <div id="log"></div>
+ <div id="suggest"></div>
+ <div class="askrow">
+  <button class="round" id="mic" aria-label="mic"><svg><use href="#i-mic"/></svg></button>
+  <input id="askIn" data-p="askPh" placeholder="Zapytaj Herolda">
+  <button class="round acc" id="send" aria-label="send"><svg><use href="#i-send"/></svg></button>
+ </div>
+</section>
+
+<!-- ===== Więcej ===== -->
+<section class="view" id="v-more">
+ <header class="bar"><h2 data-t="tabMore">Więcej</h2></header>
+
+ <div class="card">
+  <h3 data-t="langH">Język</h3>
+  <div class="seg" id="langSeg"><button data-l="pl">Polski</button><button data-l="en">English</button><button data-l="ru">Русский</button></div>
+ </div>
+
+ <div class="card">
+  <h3><svg><use href="#i-key"/></svg><span data-t="keyH">Klucz API Anthropic</span></h3>
+  <p class="mut" data-t="keyP"></p>
+  <div class="row"><input id="apiKey" type="password" placeholder="sk-ant-…"><button class="btn" id="keySave" data-t="save">Zapisz</button></div>
+  <div class="mut small" id="keyState"></div>
+ </div>
+
+ <div class="card">
+  <h3><svg><use href="#i-in"/></svg><span data-t="liH">LinkedIn</span></h3>
+  <p class="mut" data-t="liP"></p>
+  <input id="ghRepo" placeholder="dachomac-arch/przeglad-dane">
+  <input id="ghTok" type="password" placeholder="github_pat_…">
+  <div class="row"><button class="btn" id="ghSave" data-t="save">Zapisz</button><button class="btn ghost" id="ghNow" data-t="syncNow">Pobierz teraz</button></div>
+  <div class="mut small" id="ghState"></div>
+ </div>
+
+ <div class="card">
+  <h3><svg><use href="#i-news"/></svg><span data-t="srcH">Źródła</span></h3>
+  <p class="mut" data-t="srcP"></p>
+  <div id="srcList"></div>
+  <details class="addsrc"><summary data-t="addSrc">Dodaj źródło</summary>
+   <input id="nsName" data-p="nsName" placeholder="Nazwa">
+   <input id="nsUrl" data-p="nsUrl" placeholder="Adres RSS albo strona (np. osw.waw.pl)">
+   <button class="btn" id="nsAdd" data-t="add">Dodaj</button>
+  </details>
+ </div>
+
+ <div class="card">
+  <h3><svg><use href="#i-sparkle"/></svg><span data-t="autoH">Przegląd</span></h3>
+  <label class="tog"><input type="checkbox" id="autoDig"><span data-t="autoP">Opracuj przegląd automatycznie przy pierwszym otwarciu rano</span></label>
+  <button class="btn ghost" id="redo" data-t="redo">Opracuj przegląd od nowa</button>
+ </div>
+ <div class="mut small center" id="ver">Przegląd 1.__BUILD__</div>
+</section>
+</div>
+
+<nav id="tabs">
+ <button data-v="today" class="on"><svg><use href="#i-sun"/></svg><span data-t="tabToday">Dziś</span></button>
+ <button data-v="all"><svg><use href="#i-list"/></svg><span data-t="tabAll">Wszystko</span></button>
+ <button data-v="ask" class="mid"><i class="av"></i><span>Herold</span></button>
+ <button data-v="saved"><svg><use href="#i-star"/></svg><span data-t="tabSaved">Zapisane</span></button>
+ <button data-v="more"><svg><use href="#i-more"/></svg><span data-t="tabMore">Więcej</span></button>
+</nav>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
